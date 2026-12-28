@@ -1,4 +1,4 @@
-# COREMOTION: Student-Run Wellness Business
+# COREMOTION
 
 ![COREMOTION logo](images/logo.png)
 
